@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Growth Hub - Farah's Digital Services</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f8f9fa;
+        }
+
+        /* Header */
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .header-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 28px;
+            font-weight: 700;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 30px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            transition: opacity 0.3s;
+        }
+
+        .nav-links a:hover {
+            opacity: 0.8;
+        }
+
+        .whatsapp-btn {
+            background: #25d366;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 25px;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            transition: transform 0.3s;
+        }
+
+        .whatsapp-btn:hover {
+            transform: scale(1.05);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        .hero-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: center;
+        }
+
+        .hero-text h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 48px;
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+
+        .hero-text p {
+            font-size: 18px;
+            margin-bottom: 30px;
+            opacity: 0.95;
+        }
+
+        .hero-image {
+            display: flex;
+            justify-content: center;
+        }
+
+        .hero-image img {
+            width: 300px;
+            height: 300px;
+            border-radius: 50%;
+            border: 5px solid white;
+            object-fit: cover;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 15px 40px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s;
+            border: none;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        .btn-primary {
+            background: white;
+            color: #667eea;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+
+        .btn-secondary {
+            background: #25d366;
+            color: white;
+        }
+
+        .btn-secondary:hover {
+            background: #1fb354;
+            transform: translateY(-3px);
+        }
+
+        /* Services Section */
+        .services {
+            max-width: 1200px;
+            margin: 80px auto;
+            padding: 0 20px;
+        }
+
+        .section-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 42px;
+            text-align: center;
+            margin-bottom: 60px;
+            color: #333;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .service-card {
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            transition: all 0.3s;
+            text-align: center;
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+        }
+
+        .service-icon {
+            font-size: 50px;
+            margin-bottom: 20px;
+        }
+
+        .service-card h3 {
+            font-size: 24px;
+            margin-bottom: 15px;
+            color: #667eea;
+        }
+
+        .service-card p {
+            color: #666;
+            line-height: 1.8;
+        }
+
+        /* Inquiry Form Section */
+        .inquiry-section {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 60px 20px;
+            margin: 80px 0;
+        }
+
+        .inquiry-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .inquiry-content h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 36px;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 500;
+        }
+
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            width: 100%;
+            padding: 12px;
+            border: none;
+            border-radius: 8px;
+            font-family: 'Poppins', sans-serif;
+            font-size: 14px;
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        .form-note {
+            background: rgba(255,255,255,0.1);
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            font-size: 14px;
+        }
+
+        /* Contact Section */
+        .contact {
+            max-width: 1200px;
+            margin: 80px auto;
+            padding: 0 20px;
+            text-align: center;
+        }
+
+        .contact h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 36px;
+            margin-bottom: 40px;
+        }
+
+        .contact-methods {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .contact-method {
+            padding: 30px;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+
+        .contact-method h3 {
+            margin-bottom: 15px;
+            color: #667eea;
+        }
+
+        .contact-method a {
+            color: #667eea;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .qr-code {
+            margin-top: 20px;
+        }
+
+        .qr-code img {
+            width: 200px;
+            height: 200px;
+        }
+
+        /* Footer */
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+            margin-top: 80px;
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 768px) {
+            .hero-content {
+                grid-template-columns: 1fr;
+            }
+
+            .hero-text h1 {
+                font-size: 36px;
+            }
+
+            .nav-links {
+                gap: 15px;
+                font-size: 14px;
+            }
+
+            .section-title {
+                font-size: 32px;
+            }
+
+            .cta-buttons {
+                flex-direction: column;
+            }
+
+            .btn {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-content">
+            <div class="logo">Digital Growth Hub</div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#inquiry">Get Quote</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="https://wa.me/923492010953?text=Hi%20Farah%2C%20I%20want%20to%20know%20more%20about%20your%20services" class="whatsapp-btn" target="_blank">
+                        <span>💬</span> WhatsApp
+                    </a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1>Grow Your Online Presence</h1>
+                <p>Expert SEO, Web Development, Content Strategy & Competitor Analysis to help your business thrive in the digital world.</p>
+                <div class="cta-buttons">
+                    <a href="#inquiry" class="btn btn-primary">Get Started</a>
+                    <a href="https://wa.me/923492010953?text=Hi%20Farah%2C%20I%20want%20to%20know%20more%20about%20your%20services" target="_blank" class="btn btn-secondary">Message on WhatsApp</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="/manus-storage/farah-profile_1809b55f.jpg" alt="Farah - Digital Services Expert">
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <h2 class="section-title">My Services</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon">🔍</div>
+                <h3>SEO Keyword Research</h3>
+                <p>In-depth keyword analysis to identify high-value search terms for your business. I research competitor keywords and find untapped opportunities to boost your visibility.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">💻</div>
+                <h3>Website Development</h3>
+                <p>Professional, responsive websites built to convert. From design to deployment, I create websites that look amazing and perform excellently across all devices.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">📝</div>
+                <h3>Content Ideas & Strategy</h3>
+                <p>Strategic content planning that resonates with your audience. I develop content calendars and ideas that drive engagement and establish your brand authority.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">📊</div>
+                <h3>Competitor Analysis</h3>
+                <p>Comprehensive competitor research to understand market positioning. I analyze competitor strategies, identify gaps, and create actionable insights for your growth.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">🌐</div>
+                <h3>Online Presence Optimization</h3>
+                <p>Complete digital presence strategy covering all channels. From social media to search engines, I ensure your business is visible where your customers are looking.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">🎯</div>
+                <h3>Digital Strategy Consulting</h3>
+                <p>Personalized consulting to align your digital efforts with business goals. I provide strategic guidance to maximize ROI and sustainable growth.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Inquiry Form Section -->
+    <section class="inquiry-section" id="inquiry">
+        <div class="inquiry-content">
+            <h2>Tell Me About Your Project</h2>
+            <div class="form-note">
+                📌 <strong>Note:</strong> I don't display pricing here. After you submit this form, I'll message you on WhatsApp to discuss your specific needs and provide a custom quote.
+            </div>
+            <form id="inquiryForm">
+                <div class="form-group">
+                    <label for="name">Your Name *</label>
+                    <input type="text" id="name" name="name" required placeholder="Enter your name">
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address *</label>
+                    <input type="email" id="email" name="email" required placeholder="your@email.com">
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone Number *</label>
+                    <input type="tel" id="phone" name="phone" required placeholder="+92 XXX XXXXXXX">
+                </div>
+                <div class="form-group">
+                    <label for="service">Which service interests you? *</label>
+                    <select id="service" name="service" required>
+                        <option value="">Select a service</option>
+                        <option value="SEO Keyword Research">SEO Keyword Research</option>
+                        <option value="Website Development">Website Development</option>
+                        <option value="Content Ideas & Strategy">Content Ideas & Strategy</option>
+                        <option value="Competitor Analysis">Competitor Analysis</option>
+                        <option value="Online Presence Optimization">Online Presence Optimization</option>
+                        <option value="Digital Strategy Consulting">Digital Strategy Consulting</option>
+                        <option value="Multiple Services">Multiple Services</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="budget">What's your budget range?</label>
+                    <select id="budget" name="budget">
+                        <option value="">Select budget range</option>
+                        <option value="Under $500">Under $500</option>
+                        <option value="$500 - $1000">$500 - $1000</option>
+                        <option value="$1000 - $5000">$1000 - $5000</option>
+                        <option value="$5000+">$5000+</option>
+                        <option value="Not sure yet">Not sure yet</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="timeline">When do you need this completed?</label>
+                    <select id="timeline" name="timeline">
+                        <option value="">Select timeline</option>
+                        <option value="ASAP">ASAP (within 1 week)</option>
+                        <option value="2-4 weeks">2-4 weeks</option>
+                        <option value="1-3 months">1-3 months</option>
+                        <option value="Not sure">Not sure yet</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="message">Tell me about your project *</label>
+                    <textarea id="message" name="message" required placeholder="Describe your project, goals, and any specific requirements..."></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%; background: white; color: #667eea;">Submit & Get Quote on WhatsApp</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <h2>Get In Touch</h2>
+        <div class="contact-methods">
+            <div class="contact-method">
+                <h3>📧 Email</h3>
+                <p>farahasghar773@gmail.com</p>
+                <a href="mailto:farahasghar773@gmail.com">Send Email</a>
+            </div>
+            <div class="contact-method">
+                <h3>💬 WhatsApp</h3>
+                <p>+92 349 2010953</p>
+                <a href="https://wa.me/923492010953?text=Hi%20Farah%2C%20I%20want%20to%20know%20more%20about%20your%20services" target="_blank">Chat on WhatsApp</a>
+                <div class="qr-code">
+                    <img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://wa.me/923492010953" alt="WhatsApp QR Code">
+                </div>
+            </div>
+            <div class="contact-method">
+                <h3>🚀 Quick Start</h3>
+                <p>Ready to grow your business?</p>
+                <a href="#inquiry">Fill the Inquiry Form</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Digital Growth Hub - Farah's Digital Services. All rights reserved.</p>
+        <p>Building digital success, one project at a time.</p>
+    </footer>
+
+    <script>
+        document.getElementById('inquiryForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const phone = document.getElementById('phone').value;
+            const service = document.getElementById('service').value;
+            const budget = document.getElementById('budget').value;
+            const timeline = document.getElementById('timeline').value;
+            const message = document.getElementById('message').value;
+            
+            const whatsappMessage = `Hi Farah! I'm interested in your services.
+
+Name: ${name}
+Email: ${email}
+Phone: ${phone}
+Service: ${service}
+Budget: ${budget}
+Timeline: ${timeline}
+Project Details: ${message}
+
+Please send me a custom quote.`;
+            
+            const encodedMessage = encodeURIComponent(whatsappMessage);
+            window.open(`https://wa.me/923492010953?text=${encodedMessage}`, '_blank');
+            
+            // Reset form
+            this.reset();
+            alert('Redirecting to WhatsApp. Please complete the conversation there!');
+        });
+    </script>
+</body>
+</html>
